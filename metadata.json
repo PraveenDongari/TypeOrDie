@@ -1,0 +1,6 @@
+{
+  "name": "TYPE OR DIE",
+  "description": "Fast-paced arcade typing survival game to train typing speed, accuracy, and reaction time with five modes, five difficulties, boss rounds, and daily challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
